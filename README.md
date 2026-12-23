@@ -14,6 +14,7 @@
 | もじうちクエスト クリスマス版 | 文章の入力。登場人物がクリスマスのすがたになった版。音楽つき | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/moji-xmas/) |
 | かんすうクエスト タクティクス | Excelの関数（作戦ゲーム）。マス目の戦場でなかまを動かし、関数の問題にこたえて戦う | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/kansu-tactics/) |
 | もじうちクエスト タクティクス | 文章の入力（作戦ゲーム）。マス目の戦場でなかまを動かし、事務の文を打って戦う | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/moji-tactics/) |
+| もじうちクエスト 戦記 | 文章の入力（作戦ゲーム）。戦場の上でそのまま文を打って戦う。相手とのあいしょうや地形も考える作戦ゲーム | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/moji-senki/) |
 | もじうちクエスト コマンドバトル | 文章の入力（コマンドバトル）。コマンドを選び、事務の文を打って戦う | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/moji-command/) |
 | もじうちクエスト アクション | 文章の入力（アクション）。矢印キーで動いて敵をよけ、文を打ってたおす | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/moji-action/) |
 
