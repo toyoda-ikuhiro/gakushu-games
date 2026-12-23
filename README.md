@@ -25,7 +25,7 @@
 | 墨いろ迷宮 | 漢字検定4級の対策。4級の漢字と10の分野を練習するダンジョンRPG。書き取りは手書き | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/sumiiro/) |
 | ことのは大地 | 漢字検定4級の対策。広い世界を旅しながら4級の漢字を練習するオープンワールドRPG。書き取りは手書き | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/kotonoha/) |
 | 潮さい迷宮 | 漢字検定5級の対策。小学6年の漢字を練習する海のダンジョンRPG。書き取りは手書き | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/shiosai/) |
-| 木もれ日迷宮 | 漢字検定6級の対策。6級の漢字を練習する森のダンジョンRPG。書き取りは手書き | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/komorebi/) |
+| 木もれ日迷宮 | 漢字検定6級の対策。6級の漢字を練習する森のダンジョンRPG。書き取りは手書き。書き順の練習つき | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/komorebi/) |
 | 雪あかり迷宮 | 漢字検定7級の対策。7級の漢字を練習する雪のダンジョンRPG。書き取りは手書き | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/yukiakari/) |
 
 ## 画面の見本
@@ -40,3 +40,8 @@
 - 文字の表示にAdobe Fontsを使うソフトがあるため、インターネットにつないで使ってください。フォントのファイルは入れていません。
 - 漢字の5作は個人が作った学習用ゲームで、日本漢字能力検定協会の公式ソフトではありません。
 - 各ソフトは `フォルダ名/index.html` の1ファイルです。
+
+## 使っているデータの出典とライセンス
+
+- 木もれ日迷宮（`komorebi/`）の書き順の線は、[KanjiVG](https://kanjivg.tagaini.net/)（© Ulrich Apel）のデータから193字を取り出し、座標を小数第1位までに丸めて使っています。ライセンスは[クリエイティブ・コモンズ 表示 - 継承 3.0（CC BY-SA 3.0）](https://creativecommons.org/licenses/by-sa/3.0/)です。
+- 取り出して加工した書き順の線のデータも、同じCC BY-SA 3.0で提供します。コピーや改変をして配るときは、この出典とライセンスの表示を残してください。
