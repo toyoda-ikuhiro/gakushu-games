@@ -15,16 +15,18 @@
 | かんすうクエスト タクティクス | Excelの関数（作戦ゲーム）。マス目の戦場でなかまを動かし、関数の問題にこたえて戦う | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/kansu-tactics/) |
 | もじうちクエスト タクティクス | 文章の入力（作戦ゲーム）。マス目の戦場でなかまを動かし、事務の文を打って戦う | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/moji-tactics/) |
 | もじうちクエスト コマンドバトル | 文章の入力（コマンドバトル）。コマンドを選び、事務の文を打って戦う | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/moji-command/) |
+| もじうちクエスト アクション | 文章の入力（アクション）。矢印キーで動いて敵をよけ、文を打ってたおす | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/moji-action/) |
 
 ## 情報・漢字のRPG
 
 | ソフト | 内容 | 開く |
 |---|---|---|
 | システムクエスト | 情報システムとプログラミング。コマンドを選んで戦う、高校「情報Ⅱ」の学習RPG | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/system/) |
-| 墨いろ迷宮 | 漢字検定4級の対策。4級の漢字と10の分野を練習するダンジョンRPG | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/sumiiro/) |
-| 潮さい迷宮 | 漢字検定5級の対策。小学6年の漢字を練習する海のダンジョンRPG（キャラクターの動きは制作中） | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/shiosai/) |
-| 木もれ日迷宮 | 漢字検定6級の対策。6級の漢字を練習する森のダンジョンRPG（キャラクターの動きは制作中） | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/komorebi/) |
-| 雪あかり迷宮 | 漢字検定7級の対策。7級の漢字を練習する雪のダンジョンRPG（キャラクターの動きは制作中） | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/yukiakari/) |
+| 墨いろ迷宮 | 漢字検定4級の対策。4級の漢字と10の分野を練習するダンジョンRPG。書き取りは手書き | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/sumiiro/) |
+| ことのは大地 | 漢字検定4級の対策。広い世界を旅しながら4級の漢字を練習するオープンワールドRPG。書き取りは手書き | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/kotonoha/) |
+| 潮さい迷宮 | 漢字検定5級の対策。小学6年の漢字を練習する海のダンジョンRPG。書き取りは手書き | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/shiosai/) |
+| 木もれ日迷宮 | 漢字検定6級の対策。6級の漢字を練習する森のダンジョンRPG。書き取りは手書き | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/komorebi/) |
+| 雪あかり迷宮 | 漢字検定7級の対策。7級の漢字を練習する雪のダンジョンRPG。書き取りは手書き | [ひらく](https://toyoda-ikuhiro.github.io/gakushu-games/yukiakari/) |
 
 ## 画面の見本
 
@@ -36,5 +38,5 @@
 
 - 記録は、使ったパソコンのブラウザーの中だけに残ります。外部には送りません。
 - 文字の表示にAdobe Fontsを使うソフトがあるため、インターネットにつないで使ってください。フォントのファイルは入れていません。
-- 漢字の4作は個人が作った学習用ゲームで、日本漢字能力検定協会の公式ソフトではありません。
+- 漢字の5作は個人が作った学習用ゲームで、日本漢字能力検定協会の公式ソフトではありません。
 - 各ソフトは `フォルダ名/index.html` の1ファイルです。
